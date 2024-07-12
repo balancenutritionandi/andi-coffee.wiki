@@ -1,3 +1,5 @@
+![](https://balancenutritionwithandi.com/wp-content/uploads/Estrogen-Dominance-Edit-02.jpg)
+
 Have you ever thought why some of the few people sometimes feel moody, tired, or have some other strange symptoms? It is because of something that we call [**estrogen dominance**](https://balancenutritionwithandi.com/estrogen-dominance/).
 
 Estrogen is a hormone in the body, and when there is too much of it present, it can lead to many problems. This is what we call estrogenic dominance. Therefore, it is significant to understand what causes it, its effects on daily health, and how we can fix it. So, without any further delay, let's get started!
