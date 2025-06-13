@@ -39,19 +39,29 @@ Have you walked right into a room and forgotten why? Or struggled to pay attenti
 **So, What Causes Estrogen Dominance?**
 
 You might be questioning how this imbalance takes place. Here are a few not-unusual culprits:
+
 •	Chronic pressure (which depletes progesterone)
+
 •	Birth control drugs
+
 •	Exposure to xenoestrogens (artificial estrogen-like compounds in plastics and skin care)
+
 •	Poor liver detoxing
+
 •	A weight-reduction plan high in processed foods and low in fiber
 
 **How to Balance Your Hormones Naturally**
 
 Balancing your hormones doesn’t always require medication. Here are a few ways to begin, evidently reversing estrogen dominance:
+
 •	Eat cruciferous vegetables like broccoli, kale, and cauliflower
+
 •	Exercise often (mainly electricity education and HIIT)
+
 •	Reduce stress through mindfulness or yoga
+
 •	Avoid BPA and parabens in merchandise
+
 •	Support liver health with ingredients like garlic and green tea
 
 **When to Seek Help**
