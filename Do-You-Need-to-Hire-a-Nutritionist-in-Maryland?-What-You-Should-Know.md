@@ -6,8 +6,7 @@ It is not always easy to eat well. There is a lot of information on the web, whi
 
 You can reach your goals with the help of a nutritionist. Let us talk about what your visit will be like.
 
-**A Nutritionist's Job
-**
+**A Nutritionist's Job**
 
 An expert in dietetics helps people choose better foods after an activity. They know how different meals work among various people and how food impacts the body.  They can help you construct a meal plan that fits your needs, goals, while way of lifestyle.
 
