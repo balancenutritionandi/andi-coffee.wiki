@@ -49,6 +49,6 @@ This subject may include
 
 ●	**Community Support:** Plenty of local specialists can help you navigate.
 
-If you've had enough of superficial solutions, use a [Holistic Nutritionist](https://balancenutritionwithandi.com/) who is also a CNS. They assist in building lifetime habits and taking care of your health. Success comes from making small, achievable changes instead of lofty objectives.
+If you've had enough of superficial solutions, use a **[Holistic Nutritionist](https://balancenutritionwithandi.com/)** who is also a CNS. They assist in building lifetime habits and taking care of your health. Success comes from making small, achievable changes instead of lofty objectives.
 
 Arizona holistic health needs an individualized diet to prevent covering symptoms and achieve harmony.
