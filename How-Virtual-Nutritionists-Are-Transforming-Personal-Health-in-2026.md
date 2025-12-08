@@ -12,6 +12,8 @@ Health is not something that can be standardised. The case of a person might tur
 
 This personalisation factor has been instrumental in patients with chronic diseases such as diabetes, hypertension, and obesity. Instead of having to make guesses, users get access to guidance that is based on scientific evidence and is simple to follow. It is motivation and education merged in a single, smooth digital experience.
 
+![Nutritionist-Virtual](https://github.com/user-attachments/assets/75fb594d-b616-4ffb-9eb7-38c68fb9a40b)
+
 **Convenience Without Compromise**
 
 The time does not wait for us. After our daily commutes, the stress from work and the family commitments, it seems to us that it is nearly impossible to take care of ourselves. The removal of these obstacles is what virtual nutrition support does. You are free to communicate with your expert via video or text, or even by sending voice messages at any time. In case you want to eat something healthy, but you can’t decide what it should be while eating out, then take a photo of the food and get instant advice. You just had a dessert, and you are not quite sure of your caloric intake? Send a quick message that keeps you accountable.
